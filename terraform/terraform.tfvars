@@ -1,0 +1,5 @@
+project_id     = "project-c6057598-d647-4269-b38"
+region         = "us-central1"
+zone           = "us-central1-c"
+
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCjJYRt5ywyVJ6i5exVxnLcRCh25/Mm1dqTS1dRFHIVk9HLC/xMacq/cEJKqA0nOTmF0P/qJW/hFgPGyfmkI04hVqgNsPUE1hdS7f4qI+5X9nNTRfgEor0OpzjUrjvhX1FUklfSLMBRId6Cs07ldNzb9EOazRQn8pNp06bCZ1sqeGjR28ADIx7tCqz9Fz7Vp9uFdWYGlctIR+t3VXlIHzlfVDcNg3rcj3va4xvfvM3mvnejvnAHwqPMm/wOaV4lN1bTVq3m6aRwiATxuCJOXkYLoM1hu7YZbxdEGjoO3i2nK3y2Jxp1OoNxChS3RM/m1EBNadYG5rgEadJk0dqkqw6iT4BG0p3oPyCkw+qjRCJi/4gvATDfYfLv9t0R+MbVJL7pW7wIII5ydzj4HcTeh7ffMbUefZ54l6Pu1nNO+rzEhCCXfQj51y3Ph55sDrnC9SX9wWdVm3duU9iUegv4gMl9sMz00D8gfde2oTrY5dVR9ql7QKIx5facqPGhqt8evEX1NI1q58xGuaKCYDSflpYm8TOhcztj5ynQbeix2XkgbaJoUYserUDBUSugiu9iDkiHRoIhyb4LKu/nAeivDDUTd+kctqcnxwnrKDkqc7nEWb0Eh0eP4iIA067zZTzzGkREUpqB5Wm4IzXsnplypzPTK2tVXPsZund8lfWB6j4U/Q== aksharaag@gmail.com"
