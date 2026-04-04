@@ -1,7 +1,7 @@
 filebeat.inputs:
 - type: log
   paths:
-    - '/var/snap/docker/common/var-lib-docker/containers/*/*.log'
+    - '/var/lib/docker/containers/*/*.log'
   json.keys_under_root: true
   json.message_key: log
   json.add_error_key: true
