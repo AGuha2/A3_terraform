@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   backend-flask:
-    image: aqaziuog/lms-backend:latest
+    image: aqaziuog/lms-backend:2.0.0
     ports:
       - "4000:4000"
     environment:
@@ -17,7 +17,7 @@ services:
       - app-network
 
   frontend:
-    image: aqaziuog/lms-frontend:latest
+    image: aqaziuog/lms-frontend:2.0.0
     ports:
       - "80:80"
     depends_on:
